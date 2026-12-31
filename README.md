@@ -13,9 +13,14 @@ Enter species, substrate, temperature, humidity and CO2, and get:
 
 > **BE** = fresh yield ÷ substrate dry weight × 100. A BE of 90% means 900 g of mushrooms from 1,000 g of dry substrate.
 
+## Contributors
+
+- **[@MrEgggg](https://github.com/MrEgggg)**, project owner: cultivation trials and data collection
+- **[@Ensions](https://github.com/Ensions)**, collaborator: mathematical modeling and programming, including the regression model and web calculator
+
 ## Data source and scope
 
-The project owner confirms that the 122 embedded records are their own measured cultivation trials. The source files do not specify collection location, exact trial dates, measurement protocol, or whether fresh yield covers one or multiple flushes. These details are not inferred. Statistical checks confirm internal consistency, not independent replication.
+The 122 records are cultivation trials measured by the project owner. Collection location, exact trial dates, measurement protocol, and whether fresh yield covers one or multiple flushes are not documented here. The results have not been independently replicated.
 
 ## The model
 
@@ -85,14 +90,6 @@ Recalculation from the embedded records gives R² 0.895027, training RMSE 5.1972
 
 Observed group averages are descriptive summaries, distinct from the regression intercepts. Seasonal averages pool substrates and are not isolated estimates of seasonal effects. Diagnostic bands are shared across species and should be treated as factors to investigate, not universal cultivation targets.
 
-## Publish on GitHub Pages
-
-This repo is a single self-contained page: `index.html` holds the calculator, charts, data and model.
-
-1. Upload `index.html` and `README.md` to a new GitHub repository.
-2. Open **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-3. After a minute the site is live at `https://mregggg.github.io/Mushroom-Growth-Predictor/`.
-
 ## Roadmap
 
 - Run trials that vary CO2 independently of temperature.
@@ -102,4 +99,4 @@ This repo is a single self-contained page: `index.html` holds the calculator, ch
 
 ## License
 
-The supplied draft proposed MIT for code and CC BY 4.0 for data, but did not include a complete license or attribution record. No license grant is asserted in this revision; the owner should choose and supply the intended license before reuse terms are advertised.
+No license has been selected yet. Please contact the project owner before reusing the code or data.
